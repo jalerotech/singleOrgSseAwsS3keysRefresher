@@ -1,0 +1,7 @@
+python-dotenv
+requests
+pyinstaller
+Pillow
+cryptography
+rumps
+six
